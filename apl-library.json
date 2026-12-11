@@ -1,0 +1,20 @@
+{
+  "name": "torchtitan",
+  "package": "torchtitan",
+  "version": "1.0.0",
+  "title": "مكتبة torchtitan للغة APL",
+  "description": "مكتبة torchtitan للغة APL. كلمات عربية للغة APL تلف حزمة torchtitan.",
+  "entry": "torchtitan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "torchtitan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "torchtitan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-torchtitan"
+}
